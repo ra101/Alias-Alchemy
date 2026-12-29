@@ -238,6 +238,7 @@ alias grbm='git rebase $(git symbolic-ref refs/remotes/origin/HEAD | sed "s@^ref
 alias gf='git fetch'
 alias gd='git diff'
 alias gup="git push --set-upstream origin \$(parse_git_branch2)"
+alias gupf="git push --force-with-lease --set-upstream origin \$(parse_git_branch2)"
 alias gw='git whatchanged'
 alias glg="git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
 
